@@ -1,0 +1,4 @@
+# Adds the stop_agent_tree tool.
+- insert:
+    - id: stop-tree
+      name: 'dsh-stop-tree'
